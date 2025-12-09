@@ -1,0 +1,34 @@
+{
+    "name": "Advanced AI Assessment 1 - CPU",
+    "build": { "dockerfile": "../Dockerfile" },
+    "runArgs": [ "--name", "advanced-ai-assessment-1-cpu-devcontainer" ],
+    "remoteUser": "dev",
+    "customizations": {
+        "vscode": {
+            "settings": {
+                "terminal.integrated.shell.linux": "/bin/bash",
+                "terminal.integrated.env.linux": { "PATH": "/opt/conda/bin:${env:PATH}" },
+                "python.defaultInterpreterPath": "/opt/conda/bin/python",
+                "python.condaPath": "/opt/conda/bin/conda"
+            },
+            "extensions": [
+                "ms-azuretools.vscode-docker",
+                "ms-toolsai.jupyter",
+                "ms-toolsai.vscode-jupyter-cell-tags",
+                "ms-toolsai.jupyter-renderers",
+                "ms-toolsai.vscode-jupyter-slideshow",
+                "ms-toolsai.jupyter-keymap",
+                "ms-python.vscode-pylance",
+                "ms-python.python",
+                "ms-python.debugpy",
+                "GitHub.copilot",
+                "GitHub.copilot-chat",
+                "ReprEng.csv",
+                "streetsidesoftware.code-spell-checker-cspell-bundled-dictionaries"
+            ]
+        }
+    },
+    "features": {
+        "ghcr.io/devcontainers/features/git:1": {}
+    }
+}

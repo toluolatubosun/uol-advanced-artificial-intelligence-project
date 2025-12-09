@@ -1,0 +1,5 @@
+Dataset,Algorithm,Edges,BIC Score,Structure Time (s)
+HEART,HC,14.6 ± 1.0,-3379.7 ± 94.6,0.428 ± 0.026
+HEART,PC,11.6 ± 1.9,N/A,394.423 ± 67.656
+FRAUD,HC,2.2 ± 0.4,-8187.4 ± 20.0,0.508 ± 0.013
+FRAUD,PC,5.4 ± 2.0,N/A,8.074 ± 3.300
